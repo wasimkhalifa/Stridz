@@ -1,0 +1,45 @@
+/* Author new components against these semantic tokens. Published reference
+   tokens below are aliased to this contract to preserve the exact appearance. */
+:root {
+  --font-family-primary: "General Sans";
+  --font-family-stack: "General Sans", "General Sans Placeholder", sans-serif;
+  --font-size-base: 13px;
+  --font-weight-base: 500;
+  --font-line-height-base: 15.6px;
+  --font-size-xs: 12px;
+  --font-size-sm: 13px;
+  --font-size-md: 14px;
+  --font-size-lg: 16px;
+  --font-size-xl: 18px;
+  --font-size-2xl: 22px;
+  --font-size-3xl: 26px;
+  --font-size-4xl: 30px;
+  --font-size-display: clamp(40px, 6.667vw, 80px);
+  --color-text-primary: #302c28;
+  --color-text-secondary: #f7f5f0;
+  --color-text-tertiary: #6b635b;
+  --color-text-inverse: #0000ee;
+  --color-surface-base: #000000;
+  --color-surface-raised: #f5eee6;
+  --color-page: var(--color-text-secondary);
+  --color-panel: var(--color-surface-raised);
+  --color-ink: var(--color-text-primary);
+  --color-muted: var(--color-text-tertiary);
+  --color-accent: #80664f;
+  --color-accent-inverse: #c8ad90;
+  --color-action: var(--color-text-primary);
+  --color-on-action: var(--color-text-secondary);
+  --color-focus: var(--color-text-inverse);
+  --color-focus-on-dark: var(--color-text-secondary);
+  --color-media: var(--color-surface-base);
+  --color-error: #9f2929;
+  --color-error-surface: #fff0ed;
+  --color-focus-halo: var(--color-page);
+  --space-1: 12px;
+  --space-2: 16px;
+  --space-3: 24px;
+  --radius-xs: 2px;
+  --size-touch-target: 44px;
+  --motion-duration-instant: 200ms;
+  --motion-ease-standard: cubic-bezier(.2, .65, .3, 1);
+}

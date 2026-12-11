@@ -1,0 +1,377 @@
+{
+  "notes": [
+    "Per-slot image assignments prevent the original four-image rotation.",
+    "Generated concepts and existing Stridz source photographs retain distinct accurate alt descriptions.",
+    "Hero, matched comparisons and product identity thumbnails intentionally share images across their related contexts."
+  ],
+  "images": {
+    "/assets/framer/images/Lbs1fOGylFeUjTCOXJbuj237LU.png": {
+      "src": "/assets/stridz/stridzlogoWhite.png",
+      "role": "Additional runtime asset",
+      "alt": "Stridz Mobility"
+    },
+    "/assets/framer/images/6qFMrA7vReWmLSggr88d46kY9U.webp": {
+      "src": "/assets/stridz/generated/hero.webp",
+      "role": "/: Hero > Hero Frame > Background Slideshow"
+    },
+    "/assets/framer/images/wylMQVOmaT6gfD7gGw6c2NuZ7CM.webp": {
+      "src": "/assets/stridz/generated/hero.webp",
+      "role": "/: Hero > Hero Frame > Bottom Row > Default > Thumbnail"
+    },
+    "/assets/framer/images/Xyk1fvbk0SGM0pIRxA5shCNaEEE.webp": {
+      "src": "/assets/stridz/projects/project-20.webp",
+      "role": "/: Studio Intro > Container",
+      "alt": "Close view of a circular bronze coloured glass lift cabin beside timber stairs."
+    },
+    "/assets/framer/images/UGnEaJFDrCNOnovrBQPNskuXZBA.webp": {
+      "src": "/assets/stridz/projects/project-16.webp",
+      "role": "/: Studio Intro > Container",
+      "alt": "A rectangular lift doorway with frosted glass panels in a neutral coloured room."
+    },
+    "/assets/framer/images/bKYU8vb4On2bE0nYEW8bVK3O0.webp": {
+      "src": "/assets/stridz/projects/project-25.webp",
+      "role": "/: Studio Intro > Container",
+      "alt": "View through a glass doorway of a brushed metal lift cabin and its control panel."
+    },
+    "/assets/framer/images/SRIsJWzzakIwUj5mOcwkP11RffI.webp": {
+      "src": "/assets/stridz/projects/project-12.webp",
+      "role": "/: Studio Intro > Container",
+      "alt": "A dark stairlift chair and rail at the base of open metal stairs with glass balustrades."
+    },
+    "/assets/framer/images/AeEFEDJCGboGbOqtm0GfjK9k0.webp": {
+      "src": "/assets/stridz/projects/project-09.webp",
+      "role": "/: Studio Intro > Container",
+      "alt": "A lift cabin control panel framed by warm vertical lighting strips."
+    },
+    "/assets/framer/images/TEftg5TOIaCQUq5AKNrwxyHfpO0.webp": {
+      "src": "/assets/stridz/projects/project-28.webp",
+      "role": "/: Services > Container > Service Categories > Open > Details > Image; /: Services > Container > Service Categories > Phone Open > Details > Image; /services: Services > Container > Service Categories > Open > Details > Image; /services: Services > Container > Service Categories > Phone Open > Details > Image",
+      "alt": "A glass lift shaft and metal landing gate viewed from inside a bright room."
+    },
+    "/assets/framer/images/33WoD3f26gBX3vN4OCYmTjNY1zI.webp": {
+      "src": "/assets/stridz/generated/planning.webp",
+      "role": "/: Why Scissor > Container > Reason Cards > Desktop > Image; /: Why Scissor > Container > Reason Cards > Phone > Image",
+      "alt": "Illustrative architect and homeowners discussing a residential plan — AI-generated concept"
+    },
+    "/assets/framer/images/7Rylf5NFgpPsrOiesP0TGSVbpuc.webp": {
+      "src": "/assets/stridz/generated/curved-stairlift.webp",
+      "role": "/: Why Scissor > Container > Reason Cards > Desktop > Image; /: Why Scissor > Container > Reason Cards > Phone > Image",
+      "alt": "Cream stairlift on a curved timber staircase — AI-generated design concept"
+    },
+    "/assets/framer/images/L0dUyqQpHcw26sfX1GBq0wNUU0.webp": {
+      "src": "/assets/stridz/generated/cabin-walnut.webp",
+      "role": "/: Why Scissor > Container > Reason Cards > Desktop > Image; /: Why Scissor > Container > Reason Cards > Phone > Image",
+      "alt": "Walnut and brushed metal lift cabin — AI-generated design concept"
+    },
+    "/assets/framer/images/3C1obMWMtQuuSTCtxoU9XzZUWA.webp": {
+      "src": "/assets/stridz/generated/control-detail.webp",
+      "role": "/: Why Scissor > Container > Reason Cards > Desktop > Image; /: Why Scissor > Container > Reason Cards > Phone > Image",
+      "alt": "Bronze lift call button and walnut material detail — AI-generated design concept"
+    },
+    "/assets/framer/images/J1a65UDVyNd0DcDwCEKcNA3Bw8Y.webp": {
+      "src": "/assets/stridz/generated/circular.webp",
+      "role": "/: Stylists > Container > Stylist Columns > Column A > Stylist Item > Default > Portrait; /about: Stylists > Container > Stylist Columns > Column A > Stylist Item > Default > Portrait; /solutions: All Stylists > Container > Stylist Grid > Stylist Item > Default > Portrait; /solutions/circular-glass: Desktop > Hero Frame > Background Photo; /solutions/circular-glass: Phone > Hero Frame > Background Photo; /solutions/hydraulic: More Stylists > Container > Stylist Grid > Stylist Item > Default > Portrait; /solutions/gearless: More Stylists > Container > Stylist Grid > Stylist Item > Default > Portrait; /solutions/stairlifts: More Stylists > Container > Stylist Grid > Stylist Item > Default > Portrait"
+    },
+    "/assets/framer/images/0jTlQ3cZIyrt7N8Jj8cofJUU.webp": {
+      "src": "/assets/stridz/generated/hydraulic.webp",
+      "role": "/: Stylists > Container > Stylist Columns > Column A > Stylist Item > Default > Portrait; /about: Stylists > Container > Stylist Columns > Column A > Stylist Item > Default > Portrait; /solutions: All Stylists > Container > Stylist Grid > Stylist Item > Default > Portrait; /solutions/circular-glass: More Stylists > Container > Stylist Grid > Stylist Item > Default > Portrait; /solutions/hydraulic: Desktop > Hero Frame > Background Photo; /solutions/hydraulic: Phone > Hero Frame > Background Photo; /solutions/gearless: More Stylists > Container > Stylist Grid > Stylist Item > Default > Portrait; /solutions/stairlifts: More Stylists > Container > Stylist Grid > Stylist Item > Default > Portrait"
+    },
+    "/assets/framer/images/D1z1kmNYONWPNcDZHXMsEkSwerw.webp": {
+      "src": "/assets/stridz/generated/gearless.webp",
+      "role": "/: Stylists > Container > Stylist Columns > Column B > Stylist Item > Default > Portrait; /about: Stylists > Container > Stylist Columns > Column B > Stylist Item > Default > Portrait; /solutions: All Stylists > Container > Stylist Grid > Stylist Item > Default > Portrait; /solutions/circular-glass: More Stylists > Container > Stylist Grid > Stylist Item > Default > Portrait; /solutions/hydraulic: More Stylists > Container > Stylist Grid > Stylist Item > Default > Portrait; /solutions/gearless: Desktop > Hero Frame > Background Photo; /solutions/gearless: Phone > Hero Frame > Background Photo; /solutions/stairlifts: More Stylists > Container > Stylist Grid > Stylist Item > Default > Portrait"
+    },
+    "/assets/framer/images/nFNWLkWHydVICXsPR31XAtfaRDc.webp": {
+      "src": "/assets/stridz/generated/stairlift.webp",
+      "role": "/: Stylists > Container > Stylist Columns > Column B > Stylist Item > Default > Portrait; /about: Stylists > Container > Stylist Columns > Column B > Stylist Item > Default > Portrait; /solutions: All Stylists > Container > Stylist Grid > Stylist Item > Default > Portrait; /solutions/circular-glass: More Stylists > Container > Stylist Grid > Stylist Item > Default > Portrait; /solutions/hydraulic: More Stylists > Container > Stylist Grid > Stylist Item > Default > Portrait; /solutions/gearless: More Stylists > Container > Stylist Grid > Stylist Item > Default > Portrait; /solutions/stairlifts: Desktop > Hero Frame > Background Photo; /solutions/stairlifts: Phone > Hero Frame > Background Photo"
+    },
+    "/assets/framer/images/zXU8nAQirlk3q7XPBgdd7HIYk.webp": {
+      "src": "/assets/stridz/projects/project-13.webp",
+      "role": "/: Your Visit > Desktop > Pinned Stage > Container > Steps > Desktop > Image Wrap > Image; /: Your Visit > Tablet > Pinned Stage > Container > Steps > Desktop > Image Wrap > Image; /: Your Visit > Phone > Pinned Stage > Container > Steps > Phone > Image Wrap > Image; /services: Your Visit > Desktop > Pinned Stage > Container > Steps > Desktop > Image Wrap > Image; /services: Your Visit > Phone > Pinned Stage > Container > Steps > Phone > Image Wrap > Image; /services: Your Visit > Tablet > Pinned Stage > Container > Steps > Desktop > Image Wrap > Image",
+      "alt": "A green illuminated lift call button on a brushed metal panel beside a glass door."
+    },
+    "/assets/framer/images/RKbg1G5SCRaQH8YmD1E3OuXA14.webp": {
+      "src": "/assets/stridz/projects/project-27.webp",
+      "role": "/: Your Visit > Desktop > Pinned Stage > Container > Steps > Desktop > Image Wrap > Image; /: Your Visit > Tablet > Pinned Stage > Container > Steps > Desktop > Image Wrap > Image; /: Your Visit > Phone > Pinned Stage > Container > Steps > Phone > Image Wrap > Image; /services: Your Visit > Desktop > Pinned Stage > Container > Steps > Desktop > Image Wrap > Image; /services: Your Visit > Phone > Pinned Stage > Container > Steps > Phone > Image Wrap > Image; /services: Your Visit > Tablet > Pinned Stage > Container > Steps > Desktop > Image Wrap > Image",
+      "alt": "An overhead view of a glass lift shaft surrounded by a curved staircase and glass balustrades."
+    },
+    "/assets/framer/images/ErkWKyy3dKwgeev8cISrk70LLU8.webp": {
+      "src": "/assets/stridz/projects/project-14.webp",
+      "role": "/: Your Visit > Desktop > Pinned Stage > Container > Steps > Desktop > Image Wrap > Image; /: Your Visit > Tablet > Pinned Stage > Container > Steps > Desktop > Image Wrap > Image; /: Your Visit > Phone > Pinned Stage > Container > Steps > Phone > Image Wrap > Image; /services: Your Visit > Desktop > Pinned Stage > Container > Steps > Desktop > Image Wrap > Image; /services: Your Visit > Phone > Pinned Stage > Container > Steps > Phone > Image Wrap > Image; /services: Your Visit > Tablet > Pinned Stage > Container > Steps > Desktop > Image Wrap > Image",
+      "alt": "An upward view of a pale framed glass lift shaft and its structural supports."
+    },
+    "/assets/framer/images/zPY6MwXuorDAlj5r4KwFPfix3ms.webp": {
+      "src": "/assets/stridz/generated/control-detail.webp",
+      "role": "/: Your Visit > Desktop > Pinned Stage > Container > Steps > Desktop > Image Wrap > Image; /: Your Visit > Tablet > Pinned Stage > Container > Steps > Desktop > Image Wrap > Image; /: Your Visit > Phone > Pinned Stage > Container > Steps > Phone > Image Wrap > Image; /services: Your Visit > Desktop > Pinned Stage > Container > Steps > Desktop > Image Wrap > Image; /services: Your Visit > Phone > Pinned Stage > Container > Steps > Phone > Image Wrap > Image; /services: Your Visit > Tablet > Pinned Stage > Container > Steps > Desktop > Image Wrap > Image",
+      "alt": "Bronze lift call button and walnut material detail — AI-generated design concept"
+    },
+    "/assets/framer/images/eQgf4JXyZh8qSDioleZGbKBawTU.webp": {
+      "src": "/assets/stridz/projects/project-13.webp",
+      "role": "/: Client Reviews > Container > Review 1 > Quote Column > Client Selector > Active > Photo; /: Client Reviews > Container > Review 1 > Client Photo; /solutions: Client Reviews > Container > Review 1 > Quote Column > Client Selector > Active > Photo; /solutions: Client Reviews > Container > Review 1 > Client Photo",
+      "alt": "A green illuminated lift call button on a brushed metal panel beside a glass door."
+    },
+    "/assets/framer/images/9fkUKrBJl6ab3H08ntGRcldEuc.webp": {
+      "src": "/assets/stridz/projects/project-22.webp",
+      "role": "/: Client Reviews > Container > Review 1 > Quote Column > Client Selector > Inactive > Photo; /solutions: Client Reviews > Container > Review 1 > Quote Column > Client Selector > Inactive > Photo",
+      "alt": "A woman with luggage stands beside a slim cylindrical glass lift in a bright room."
+    },
+    "/assets/framer/images/Awwd5BcHJHBFAHiMZXwixJXXA.webp": {
+      "src": "/assets/stridz/projects/project-19.webp",
+      "role": "/: Client Reviews > Container > Review 1 > Quote Column > Client Selector > Inactive > Photo; /solutions: Client Reviews > Container > Review 1 > Quote Column > Client Selector > Inactive > Photo",
+      "alt": "A person using a wheelchair and another person stand beside a round glass lift with its door open."
+    },
+    "/assets/framer/images/68glrMu5SF8KivitALGY0RDnQ.webp": {
+      "src": "/assets/stridz/projects/project-03.webp",
+      "role": "/: Client Reviews > Container > Review 1 > Quote Column > Client Selector > Inactive > Photo; /solutions: Client Reviews > Container > Review 1 > Quote Column > Client Selector > Inactive > Photo",
+      "alt": "A grey upholstered stairlift chair with armrests and a footrest at the bottom of a staircase."
+    },
+    "/assets/framer/images/mqShyftM6wUuiO8Gypwv6LSnNqk.webp": {
+      "src": "/assets/stridz/projects/project-01.webp",
+      "role": "/: Lookbook > Curved Archive",
+      "alt": "Close-up of a stairlift armrest and controls beside a dark metal stair railing."
+    },
+    "/assets/framer/images/NxYFT5mKijNxvlbhIu7hRI1fY.webp": {
+      "src": "/assets/stridz/projects/project-04.webp",
+      "role": "/: Lookbook > Curved Archive",
+      "alt": "A rectangular glass lift in a bright interior beside stairs and glass balustrades."
+    },
+    "/assets/framer/images/Wv8iQ4mnyySrEPDkrFP0EjKI.webp": {
+      "src": "/assets/stridz/projects/project-05.webp",
+      "role": "/: Lookbook > Curved Archive",
+      "alt": "A cylindrical glass lift with bronze coloured framing in an ornate double height interior."
+    },
+    "/assets/framer/images/UIXoK8Qi058hAtIAP0klJTiwnA4.webp": {
+      "src": "/assets/stridz/projects/project-07.webp",
+      "role": "/: Lookbook > Curved Archive",
+      "alt": "A tall glass lift with dark framing and an illuminated cabin in a stone finished interior."
+    },
+    "/assets/framer/images/vehNgM6P2jpVeHe3DzmwFRdvDgE.webp": {
+      "src": "/assets/stridz/projects/project-10.webp",
+      "role": "/: Lookbook > Curved Archive",
+      "alt": "An illuminated glass and metal lift doorway in a dark finished entrance space."
+    },
+    "/assets/framer/images/dEU3e4R8qF31WvvhuQMBr0oiDOU.webp": {
+      "src": "/assets/stridz/projects/project-11.webp",
+      "role": "/: Lookbook > Curved Archive",
+      "alt": "A light coloured stairlift chair and curved rail at the foot of a sweeping staircase."
+    },
+    "/assets/framer/images/e8GASNB2z4X9zAEqZY1ByusOc8.webp": {
+      "src": "/assets/stridz/projects/project-14.webp",
+      "role": "/: Lookbook > Curved Archive",
+      "alt": "An upward view of a pale framed glass lift shaft and its structural supports."
+    },
+    "/assets/framer/images/x4tIpmSDKOVfKmqfRzTYv8nA.webp": {
+      "src": "/assets/stridz/projects/project-17.webp",
+      "role": "/: Lookbook > Curved Archive",
+      "alt": "A glass lift beside a dark circular wall feature in a furnished interior with patterned flooring."
+    },
+    "/assets/framer/images/cZu5yvX5rnt22eFUoYnFb8qyc.webp": {
+      "src": "/assets/stridz/projects/project-18.webp",
+      "role": "/: Lookbook > Curved Archive",
+      "alt": "An open lift doorway reveals a mirrored cabin and a ceiling with small decorative lights."
+    },
+    "/assets/framer/images/7xsaYC3BCeOF2IEgkhR3CRyFkg.webp": {
+      "src": "/assets/stridz/projects/project-21.webp",
+      "role": "/: Lookbook > Curved Archive",
+      "alt": "A cylindrical glass lift with silver coloured framing beside a curved staircase in a modern room."
+    },
+    "/assets/framer/images/JMg9rwgRlQ6lRRqhlLNNGjEfA7Y.webp": {
+      "src": "/assets/stridz/projects/project-22.webp",
+      "role": "/: Lookbook > Curved Archive",
+      "alt": "A woman with luggage stands beside a slim cylindrical glass lift in a bright room."
+    },
+    "/assets/framer/images/kZ7a98RSt3b9MyYFhjTZZSBI8.webp": {
+      "src": "/assets/stridz/projects/project-23.webp",
+      "role": "/: Lookbook > Curved Archive",
+      "alt": "A tall cylindrical glass lift with grey framing connects two visible floor levels in a living space."
+    },
+    "/assets/framer/images/WCszI9R16V2oj27Wi2oiOtpleI.webp": {
+      "src": "/assets/stridz/projects/project-25.webp",
+      "role": "/: Lookbook > Curved Archive",
+      "alt": "View through a glass doorway of a brushed metal lift cabin and its control panel."
+    },
+    "/assets/framer/images/RpxcpO33XfquiJGrn6ShFmfkR8.webp": {
+      "src": "/assets/stridz/projects/project-27.webp",
+      "role": "/: Lookbook > Curved Archive",
+      "alt": "An overhead view of a glass lift shaft surrounded by a curved staircase and glass balustrades."
+    },
+    "/assets/framer/images/Ct04JZyxPv7ZviFzMl4dl72uZ0.png": {
+      "src": "/assets/stridz/stridzlogoWhite.png",
+      "role": "/: Desktop > Container > Color; /: Phone > Container > Color; /: Tablet > Container > Color; /about: Desktop > Container > Color; /about: Phone > Container > Color; /about: Tablet > Container > Color; /services: Desktop > Container > Color; /services: Phone > Container > Color; /services: Tablet > Container > Color; /solutions: Desktop > Container > Color; /solutions: Phone > Container > Color; /solutions: Tablet > Container > Color; /contact: Desktop > Container > Color; /contact: Phone > Container > Color; /contact: Tablet > Container > Color; /solutions/circular-glass: Desktop > Container > Color; /solutions/circular-glass: Phone > Container > Color; /solutions/circular-glass: Tablet > Container > Color; /solutions/hydraulic: Desktop > Container > Color; /solutions/hydraulic: Phone > Container > Color; /solutions/hydraulic: Tablet > Container > Color; /solutions/gearless: Desktop > Container > Color; /solutions/gearless: Phone > Container > Color; /solutions/gearless: Tablet > Container > Color; /solutions/stairlifts: Desktop > Container > Color; /solutions/stairlifts: Phone > Container > Color; /solutions/stairlifts: Tablet > Container > Color",
+      "alt": "Stridz Mobility"
+    },
+    "/assets/framer/images/NqUWToyHts0BsHYNGUhlR6aEYZ4.webp": {
+      "src": "/assets/stridz/generated/cabin-walnut.webp",
+      "role": "Additional runtime asset",
+      "alt": "Walnut and brushed metal lift cabin — AI-generated design concept"
+    },
+    "/assets/framer/images/7l4VARrSeo2GvadbJrYJEaZpwI.webp": {
+      "src": "/assets/stridz/generated/exterior-dusk.webp",
+      "role": "/about: Desktop > Hero Frame > Background Photo; /about: Phone > Hero Frame > Background Photo",
+      "alt": "Enclosed glass elevator outside a garden villa at dusk — AI-generated design concept"
+    },
+    "/assets/framer/images/0nAz6vDYi06OOte34a4To6HjeGM.webp": {
+      "src": "/assets/stridz/generated/planning.webp",
+      "role": "/about: Our Story > Container > Founder Row > Founder Figure > Image",
+      "alt": "Illustrative architect and homeowners discussing a residential plan — AI-generated concept"
+    },
+    "/assets/framer/images/OAKnaCUpPQEN1CiBIgrJB0YLTeg.webp": {
+      "src": "/assets/stridz/projects/project-04.webp",
+      "role": "/about: Studio Space > Container > Photo Mosaic > Default > Photo",
+      "alt": "A rectangular glass lift in a bright interior beside stairs and glass balustrades."
+    },
+    "/assets/framer/images/cW79BDa4qsSNk8g3loH9zJOjsKY.webp": {
+      "src": "/assets/stridz/generated/control-detail.webp",
+      "role": "/about: Studio Space > Container > Photo Mosaic > Default > Photo",
+      "alt": "Bronze lift call button and walnut material detail — AI-generated design concept"
+    },
+    "/assets/framer/images/cUZEVlDkpMBRI9WgB1sAarP1gyk.webp": {
+      "src": "/assets/stridz/projects/project-14.webp",
+      "role": "/about: Studio Space > Container > Photo Mosaic > Default > Photo",
+      "alt": "An upward view of a pale framed glass lift shaft and its structural supports."
+    },
+    "/assets/framer/images/aN8A7Z6dV7f4KlQGoIZOMLUHg.webp": {
+      "src": "/assets/stridz/generated/cabin-walnut.webp",
+      "role": "/about: Studio Space > Container > Photo Mosaic > Default > Photo",
+      "alt": "Walnut and brushed metal lift cabin — AI-generated design concept"
+    },
+    "/assets/framer/images/d5wwyuEfCBDSYF22yj81MN79qsc.webp": {
+      "src": "/assets/stridz/projects/project-23.webp",
+      "role": "/about: Studio Space > Container > Photo Mosaic > Default > Photo",
+      "alt": "A tall cylindrical glass lift with grey framing connects two visible floor levels in a living space."
+    },
+    "/assets/framer/images/azOkrWuibKB7DiRkNnCqPvpYvc.webp": {
+      "src": "/assets/stridz/generated/planning.webp",
+      "role": "/contact: Desktop > Hero Frame > Background Photo; /contact: Phone > Hero Frame > Background Photo",
+      "alt": "Illustrative architect and homeowners discussing a residential plan — AI-generated concept"
+    },
+    "/assets/framer/images/gxo3K7j0zroNKWnfR7xDEcM.webp": {
+      "src": "/assets/stridz/generated/service.webp",
+      "role": "/services: Desktop > Hero Frame > Background Photo; /services: Phone > Hero Frame > Background Photo"
+    },
+    "/assets/framer/images/CWF4CqZIeUKg0HoRgIpr3LrQ4gE.webp": {
+      "src": "/assets/stridz/generated/black-frame-atrium.webp",
+      "role": "/solutions: Desktop > Hero Frame > Background Photo; /solutions: Phone > Hero Frame > Background Photo",
+      "alt": "Black framed glass lift in a bright white duplex — AI-generated design concept"
+    },
+    "/assets/framer/images/ucRbnSR5XsC9pVQch7v686eTwHo.webp": {
+      "src": "/assets/stridz/projects/project-07.webp",
+      "role": "/solutions/gearless: Recent Work > Container > Work Gallery > Work Photo",
+      "alt": "A tall glass lift with dark framing and an illuminated cabin in a stone finished interior."
+    },
+    "/assets/framer/images/Ku1RwwLnDo8TdXhA04QlKgGk.webp": {
+      "src": "/assets/stridz/projects/project-17.webp",
+      "role": "/solutions/gearless: Recent Work > Container > Work Gallery > Work Photo",
+      "alt": "A glass lift beside a dark circular wall feature in a furnished interior with patterned flooring."
+    },
+    "/assets/framer/images/ne9iZXPUDrzNzSgbeCRg01J70.webp": {
+      "src": "/assets/stridz/projects/project-18.webp",
+      "role": "/solutions/gearless: Recent Work > Container > Work Gallery > Work Photo",
+      "alt": "An open lift doorway reveals a mirrored cabin and a ceiling with small decorative lights."
+    },
+    "/assets/framer/images/EMDX5dS9dLSH3VV88F8xlErehkg.webp": {
+      "src": "/assets/stridz/projects/project-02.webp",
+      "role": "/solutions/hydraulic: Recent Work > Container > Work Gallery > Work Photo",
+      "alt": "A white framed glass lift with a metal cabin door, beside an indoor staircase and a green plant."
+    },
+    "/assets/framer/images/iZkPSSWDU3ABZiWnRAagmeXhwsE.webp": {
+      "src": "/assets/stridz/projects/project-16.webp",
+      "role": "/solutions/hydraulic: Recent Work > Container > Work Gallery > Work Photo",
+      "alt": "A rectangular lift doorway with frosted glass panels in a neutral coloured room."
+    },
+    "/assets/framer/images/p92oLmkb0IpGTZfNwy1vpkDyYow.webp": {
+      "src": "/assets/stridz/projects/project-28.webp",
+      "role": "/solutions/hydraulic: Recent Work > Container > Work Gallery > Work Photo",
+      "alt": "A glass lift shaft and metal landing gate viewed from inside a bright room."
+    },
+    "/assets/framer/images/URVVzOKNH3YkDD0DLshOwQ32k.webp": {
+      "src": "/assets/stridz/projects/project-01.webp",
+      "role": "/solutions/stairlifts: Recent Work > Container > Work Gallery > Work Photo",
+      "alt": "Close-up of a stairlift armrest and controls beside a dark metal stair railing."
+    },
+    "/assets/framer/images/KFLG7adWV2yD8y6urzKgZY0ncGI.webp": {
+      "src": "/assets/stridz/projects/project-03.webp",
+      "role": "/solutions/stairlifts: Recent Work > Container > Work Gallery > Work Photo",
+      "alt": "A grey upholstered stairlift chair with armrests and a footrest at the bottom of a staircase."
+    },
+    "/assets/framer/images/UcDyc6WbBuRYq5drSBjq6ZKsnYk.webp": {
+      "src": "/assets/stridz/projects/project-11.webp",
+      "role": "/solutions/stairlifts: Recent Work > Container > Work Gallery > Work Photo",
+      "alt": "A light coloured stairlift chair and curved rail at the foot of a sweeping staircase."
+    },
+    "/assets/framer/images/EqhzDF2itOkKbv4PrvqlVBB7Hac.webp": {
+      "src": "/assets/stridz/projects/project-05.webp",
+      "role": "/solutions/circular-glass: Recent Work > Container > Work Gallery > Work Photo",
+      "alt": "A cylindrical glass lift with bronze coloured framing in an ornate double height interior."
+    },
+    "/assets/framer/images/b0jyxOYkOD74tDaFPQIevXgCSpA.webp": {
+      "src": "/assets/stridz/projects/project-21.webp",
+      "role": "/solutions/circular-glass: Recent Work > Container > Work Gallery > Work Photo",
+      "alt": "A cylindrical glass lift with silver coloured framing beside a curved staircase in a modern room."
+    },
+    "/assets/framer/images/oIzHo5BmFrAbmtOE6jlakudaJo.webp": {
+      "src": "/assets/stridz/projects/project-23.webp",
+      "role": "/solutions/circular-glass: Recent Work > Container > Work Gallery > Work Photo",
+      "alt": "A tall cylindrical glass lift with grey framing connects two visible floor levels in a living space."
+    },
+    "/assets/framer/images/0Ypf4KGT6ycdUchfswgnjrOsPo.webp": {
+      "src": "/assets/stridz/generated/exterior-dusk.webp",
+      "role": "Additional runtime asset",
+      "alt": "Enclosed glass elevator outside a garden villa at dusk — AI-generated design concept"
+    },
+    "/assets/framer/images/1inQQomU11PucTno16DDSVZfifA.webp": {
+      "src": "/assets/stridz/generated/curved-stairlift.webp",
+      "role": "Additional runtime asset",
+      "alt": "Cream stairlift on a curved timber staircase — AI-generated design concept"
+    },
+    "/assets/framer/images/5HWm5BwUc211lW4Yneu9LldYSNg.webp": {
+      "src": "/assets/stridz/projects/project-25.webp",
+      "role": "Additional runtime asset",
+      "alt": "View through a glass doorway of a brushed metal lift cabin and its control panel."
+    },
+    "/assets/framer/images/85MLEfM8g7C836osRShgeztJ5eM.webp": {
+      "src": "/assets/stridz/generated/control-detail.webp",
+      "role": "Additional runtime asset",
+      "alt": "Bronze lift call button and walnut material detail — AI-generated design concept"
+    },
+    "/assets/framer/images/aai83K5Hhb8s4barfyOwtk9TL6w.webp": {
+      "src": "/assets/stridz/generated/stairlift.webp",
+      "role": "Additional runtime asset"
+    },
+    "/assets/framer/images/aCDuKb1cw2hLdVD3FC7wr2WdPMc.webp": {
+      "src": "/assets/stridz/generated/cabin-after.webp",
+      "role": "Additional runtime asset"
+    },
+    "/assets/framer/images/CJfz25pm9xCkl129zFtdltivg8.png": {
+      "src": "/assets/stridz/generated/planning.webp",
+      "role": "Additional runtime asset",
+      "alt": "Illustrative architect and homeowners discussing a residential plan — AI-generated concept"
+    },
+    "/assets/framer/images/fMTiJi2sJdzEkS6zGnH3yLGLg.webp": {
+      "src": "/assets/stridz/generated/stairs-before.webp",
+      "role": "Additional runtime asset"
+    },
+    "/assets/framer/images/GfGkADagM4KEibNcIiRUWlfrR0.jpg": {
+      "src": "/assets/stridz/stridzlogo.png",
+      "role": "Additional runtime asset",
+      "alt": "Stridz Mobility"
+    },
+    "/assets/framer/images/IWlKIfxPpcCj3rSfZqndP4mA.png": {
+      "src": "/assets/stridz/stridzlogoWhite.png",
+      "role": "Additional runtime asset",
+      "alt": "Stridz Mobility"
+    },
+    "/assets/framer/images/LhnggSRDmXwuz9wL09487hJgU.webp": {
+      "src": "/assets/stridz/generated/home-before.webp",
+      "role": "Additional runtime asset"
+    },
+    "/assets/framer/images/noAH72TLMucVuPfYRqahLNrMY.webp": {
+      "src": "/assets/stridz/generated/cabin-before.webp",
+      "role": "Additional runtime asset"
+    },
+    "/assets/framer/images/V58R2MYJtWfle5p2mrObdbNRXw.webp": {
+      "src": "/assets/stridz/generated/black-frame-atrium.webp",
+      "role": "Additional runtime asset",
+      "alt": "Black framed glass lift in a bright white duplex — AI-generated design concept"
+    }
+  }
+}

@@ -1,0 +1,62 @@
+/* Brand assets sit inside the original responsive Scissor layout. */
+:root {
+  --brand-logo-width: 136px;
+  --brand-logo-height: 48px;
+}
+img[alt="Stridz Mobility"], img[src$="/stridzlogoWhite.png"] {
+  object-fit: contain !important;
+  object-position: left center !important;
+}
+a[name="Logo"] > div {
+  width: var(--brand-logo-width) !important;
+  height: var(--brand-logo-height) !important;
+  flex: none !important;
+}
+a[name="Logo"] { overflow: visible !important; }
+/* Keep header text readable across every home slideshow exposure. */
+#hero [data-framer-name="Background Slideshow"]::after {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto;
+  height: calc(var(--space-3) * 8);
+  z-index: 2;
+  pointer-events: none;
+  background: linear-gradient(to bottom,
+    color-mix(in srgb, var(--color-media) 78%, transparent),
+    color-mix(in srgb, var(--color-media) 58%, transparent) 50%,
+    transparent);
+}
+a[name="Logo"][data-framer-name="Dark"] img {
+  content: url('/assets/stridz/stridzlogo.png');
+}
+[data-framer-name="Stars"], #__framer-badge-container {
+  display: none !important;
+}
+.concept-note {
+  font: 500 var(--font-size-xs,12px)/1.5 var(--font-family-primary,"General Sans",sans-serif);
+  color: var(--color-text-tertiary);
+}
+.preview-form-note { margin: 0; grid-column: 1 / -1 !important; width: 100%; }
+.hero-concept-note {
+  position: absolute;
+  right: calc(var(--space-3) * 3);
+  bottom: var(--space-3);
+  z-index: 3;
+  margin: 0;
+  padding: var(--space-1);
+  color: var(--color-on-action);
+  background: var(--color-action);
+  border-radius: var(--radius-xs);
+  font: 500 var(--font-size-xs)/1.4 var(--font-family-stack);
+  pointer-events: none;
+}
+@media (max-width:809px) {
+  :root { --brand-logo-width: 112px; --brand-logo-height: 40px; }
+  #hero img[src$="/hero.webp"] { object-position: 75% center !important; }
+  .hero-concept-note { top: calc(var(--space-3) * 3); right: var(--space-3); bottom: auto; }
+}
+@media (max-width:359px) {
+  #hero { min-height: calc(var(--space-3) * 36) !important; }
+  #hero h1 { font-size: var(--font-size-display) !important; }
+}
+form :is(input,textarea)::placeholder { color: var(--color-ink) !important; opacity: 1; }

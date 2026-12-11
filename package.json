@@ -1,0 +1,14 @@
+{
+  "name": "stridz-mobility-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Stridz Mobility home elevator website with architectural concepts, responsive layouts and preserved reference motion.",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "preview": "node server.js --dist",
+    "build": "node tools/build.js",
+    "check": "node tools/check.js"
+  },
+  "engines": { "node": ">=16" }
+}

@@ -1,0 +1,66 @@
+{
+  "mode": "Built-in image generation",
+  "disclosure": "AI-generated architectural concepts. These images do not represent completed Stridz Mobility projects.",
+  "images": [
+    {
+      "key": "hero",
+      "file": "hero.webp",
+      "source": "hero.png",
+      "prompt": "Use case: photorealistic-natural. Asset type: wide full-bleed website hero photograph for Stridz Mobility home elevators. Scene: a sophisticated contemporary Indian villa with warm cream travertine walls, soft oak accents, double-height light-filled lobby. Subject: an elegant cylindrical transparent glass home elevator with refined champagne brushed-metal frame, inside a real enclosed shaft, grounded at floor level with aligned closed accessible entrance, set on the RIGHT HALF of the image. Tall atrium and a discreet staircase in background. Composition: landscape 16:9 architectural editorial photography, level verticals, wide 24mm lens, plenty of quiet shadowed warm-stone negative space across LEFT HALF for white website headline; entire lift clearly readable, no people. Lighting: warm natural afternoon light, restrained soft integrated lighting, realistic reflections and construction details. Premium, calm, welcoming, believable residential proportions. No text, lettering, logos, watermark, collage, exposed unsafe mechanisms, floating lift cabin, or impossible geometry."
+    },
+    {
+      "key": "circular",
+      "file": "circular.webp",
+      "source": "circular.png",
+      "prompt": "Use case: product-mockup. Asset type: portrait product/editorial photograph for premium home elevator website. Subject: a refined round transparent glass residential hydraulic elevator inside a contemporary Indian duplex, full height cylindrical framed enclosure, elegant champagne bronze vertical rails and curved glass doors, precise realistic floor landing and entrance. Scene: warm ivory travertine lobby with oak, sculptural daylight, quiet sophisticated architectural magazine look. Composition: portrait 3:4, elevator as clear central subject, enough surrounding architecture to communicate scale, straight verticals, photorealistic material textures and subtle glass reflections. Closed doors at an aligned landing. No people, no text, logos, watermark, collage, visible pistons, exposed shaft hazards, duplicated doors or impossible geometry."
+    },
+    {
+      "key": "hydraulic",
+      "file": "hydraulic.webp",
+      "source": "hydraulic.png",
+      "prompt": "Use case: photorealistic-natural. Asset type: portrait editorial product photograph for premium residential elevator website. A rectangular enclosed glass hydraulic home elevator in a beautifully considered Indian villa interior, slim champagne-metal frame, closed glass doors at floor level, refined warm oak cabin back wall and soft ceiling lighting. Cream travertine walls and pale stone flooring, discreet staircase alongside, sophisticated calm contemporary architecture. 3:4 portrait composition, straight verticals, full entrance and surrounding architectural context, professionally photographed with realistic glass reflections and natural daylight. The elevator has a believable enclosure and landing. No people, no text or logos, no exposed mechanical components, no collage, no floating cabin."
+    },
+    {
+      "key": "gearless",
+      "file": "gearless.webp",
+      "source": "gearless.png",
+      "prompt": "Use case: photorealistic-natural. Asset type: portrait photograph for compact home lift solution card. A compact rectangular residential elevator integrated neatly into a narrow but premium contemporary home corridor, brushed stainless-steel closed center-opening doors, warm oak trims, accessible level pale limestone floor, soft warm ceiling lights. Restrained beige and taupe palette, carefully proportioned real architecture, elegant simple detailing. 3:4 portrait, centered doorway, full lift entrance framed by architecture, crisp editorial architectural photography, believable dimensions and authentic metal texture. No text, no logos, no people, no diagrams, no duplicated door handles, no fantasy mechanisms."
+    },
+    {
+      "key": "stairlift",
+      "file": "stairlift.webp",
+      "source": "stairlift.png",
+      "prompt": "Use case: photorealistic-natural. Asset type: portrait editorial product photograph for a premium home accessibility website. A realistic compact seated stairlift parked at the lower landing of an elegant straight indoor staircase in a contemporary Indian home. One cream upholstered chair with neatly folded armrests, a footrest, discreet seatbelt, securely mounted on a SINGLE slim rail that follows the stone stair treads on the right edge; ample stair passage remains. Warm oak handrail on wall, cream stone, quiet daylight through a window, refined lived-in residential interior. Camera sees the chair, stair rail, whole staircase and landing clearly, 3:4 portrait. Correct practical chair orientation toward landing, coherent stair geometry. No people, text, logos, watermarks, wheelchairs, extra rails or impossible floating parts."
+    },
+    {
+      "key": "service",
+      "file": "service.webp",
+      "source": "service.png",
+      "prompt": "Use case: photorealistic-natural. Asset type: wide editorial website service photograph for a home elevator company in India. A professional Indian elevator engineer in clean charcoal workwear standing at a closed residential lift entrance, calmly checking a small tablet and an external wall call panel during a service visit. Warm cream-and-oak contemporary interior, brushed-metal lift doors, natural light, restrained premium documentary feel, realistic hands and materials. No open electrical panels or dangerous activity. Landscape 16:9 composition with the person and lift entrance on the right two-thirds and architectural breathing space left. Friendly and competent but unstaged. No visible company logo, no legible screen text, no hardhat indoors, no watermark, no collage."
+    },
+    {
+      "key": "home-before",
+      "file": "home-before.webp",
+      "source": "home-before.png",
+      "prompt": "Edit target: the attached architectural photograph of a contemporary cream stone Indian villa with a cylindrical glass elevator on the right. Create the BEFORE design-study image: remove only the entire elevator and its enclosure, replacing it with an empty continuous atrium volume and matching uninterrupted pale stone floor and natural background architecture. Preserve the camera angle, framing, dimensions, daylight, staircase, wall textures, balcony, plants and all architecture outside the elevator footprint exactly. The result is an elegant empty double-height lobby before a lift is added. Photorealistic. No text, people, logos or watermark."
+    },
+    {
+      "key": "stairs-before",
+      "file": "stairs-before.webp",
+      "source": "stairs-before.png",
+      "prompt": "Edit target: the attached portrait photograph of an Indian home staircase with a cream seated stairlift. Create a BEFORE concept image by removing only the stairlift chair, its base, its slim silver rail and rail brackets. Restore the same unobstructed pale stone staircase and wall beneath. Keep the wooden handrail, every step, window, lighting, wall pictures, floor, plants, camera angle and framing unchanged. Photorealistic, no new objects, no people, no text or watermark."
+    },
+    {
+      "key": "cabin-after",
+      "file": "cabin-after.webp",
+      "source": "cabin-after.png",
+      "prompt": "Use case: photorealistic-natural. Asset type: portrait elevator interior design inspiration photograph for a premium home mobility website. View straight into a small beautifully finished residential elevator cabin from the landing with the doors fully open and level threshold visible. Refined warm oak rear wall, champagne brushed-metal side panels, one horizontal handrail, warm indirect ceiling light, pale natural stone floor. Practical coherent enclosed elevator proportions and polished joinery, restrained cream and bronze palette. Architecturally accurate editorial photograph, straight verticals, 3:4 portrait. No people, text, logos, mirror reflections of camera, extra doors, exposed mechanics or watermark."
+    },
+    {
+      "key": "cabin-before",
+      "file": "cabin-before.webp",
+      "source": "cabin-before.png",
+      "prompt": "Edit the attached photograph of an open warm oak and bronze home elevator cabin to create a BEFORE design concept. Change only the cabin finishes inside the doorway to plain older brushed stainless-steel walls, a flat practical white ceiling light and a plain grey vinyl cabin floor. Keep the exact same exterior doorway, stone landing walls, bronze outer frame, dimensions, handrail location, open doors, threshold, camera angle, framing and perspective. No damage, dirt, unsafe mechanics or people. Photorealistic restrained earlier interior, no text, logos or watermark."
+    }
+  ]
+}

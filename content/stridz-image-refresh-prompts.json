@@ -1,0 +1,54 @@
+{
+  "mode": "Built-in image generation",
+  "disclosure": "AI-generated design concepts. These images do not represent completed Stridz installations or actual staff/client photographs.",
+  "images": [
+    {
+      "key": "exterior-dusk",
+      "prompt": "Use case: photorealistic-natural. Asset type: landscape 16:9 architectural editorial photograph for a premium Indian home elevator website. A slender rectangular enclosed transparent glass residential elevator with dark bronze framing installed along the exterior of a contemporary off-white two-storey villa, viewed from a landscaped garden at blue-hour dusk. Warm interior lights, dark green planting, quiet pale concrete terrace, coherent aligned closed landing doors. Wide camera framing with entire lift and architecture, clear verticals. Restrained sophisticated magazine photography, natural material texture, convincing scale. Distinct from a cream circular indoor lift. No people, words, logos, watermark, collage, exposed dangerous mechanisms or floating structures.",
+      "sourceGeneratedPath": "C:\\Users\\wasim.khalifa\\.codex\\generated_images\\01a26544-02f6-7890-a907-88ef8a4a5bdd\\exec-26d2426d-7643-4285-b15d-8e027973a29d.png",
+      "source": "/assets/stridz/generated/exterior-dusk.png",
+      "file": "/assets/stridz/generated/exterior-dusk.webp",
+      "alt": "Enclosed glass elevator outside a garden villa at dusk — AI-generated design concept"
+    },
+    {
+      "key": "black-frame-atrium",
+      "prompt": "Use case: photorealistic-natural. Asset type: landscape 16:9 architectural editorial website photograph. A crisp black rectangular enclosed glass home elevator rising through a bright white minimalist duplex with pale oak floating-look but properly supported staircase, white plaster walls and daylight from high windows. The lift is compact, grounded and enclosed with coherent entrance aligned at floor level; subtle dark metal lines contrast the airy open white architecture. Wide architectural view from an oblique angle, realistic residential proportions and straight verticals. Not a round champagne cylinder, not a beige travertine lobby. Premium natural photography, no people, no text or logo, no watermark, no impossible or unsafe geometry.",
+      "sourceGeneratedPath": "C:\\Users\\wasim.khalifa\\.codex\\generated_images\\01a26544-02f6-7890-a907-88ef8a4a5bdd\\exec-07978906-0381-44e4-9403-c6e99dfaf627.png",
+      "source": "/assets/stridz/generated/black-frame-atrium.png",
+      "file": "/assets/stridz/generated/black-frame-atrium.webp",
+      "alt": "Black framed glass lift in a bright white duplex — AI-generated design concept"
+    },
+    {
+      "key": "cabin-walnut",
+      "prompt": "Use case: photorealistic-natural. Asset type: portrait 3:4 elevator interior editorial photograph for a premium residential mobility website. Looking straight through an open lift doorway from a level landing into a small refined cabin with rich dark walnut rear wall, brushed silver side panels, one elegant horizontal handrail and warm indirect perimeter ceiling light. Slate toned cabin floor, ivory plaster outside the doorway, crisp believable enclosed proportions, fully visible safe level threshold. Darker sophisticated palette, beautiful wood grain and tactile metal. No gold oak cabin, no mirror camera reflection, no people, words, logos, watermarks, extra doors, or exposed mechanisms.",
+      "sourceGeneratedPath": "C:\\Users\\wasim.khalifa\\.codex\\generated_images\\01a26544-02f6-7890-a907-88ef8a4a5bdd\\exec-c95a7735-8d57-4936-895b-e7e1eb3b7d3a.png",
+      "source": "/assets/stridz/generated/cabin-walnut.png",
+      "file": "/assets/stridz/generated/cabin-walnut.webp",
+      "alt": "Walnut and brushed metal lift cabin — AI-generated design concept"
+    },
+    {
+      "key": "control-detail",
+      "prompt": "Use case: photorealistic-natural. Asset type: portrait 3:4 premium elevator material detail photograph for a website. Tight oblique architectural macro of a single elegant circular lift call button with a subtle warm illuminated ring on a narrow brushed bronze wall plate, installed beside a dark bronze elevator door. Fluted medium walnut panel meets softly textured ivory stone at the edge. No words, letters, digits or branding on the plate. Tactile bronze grain, gentle light and soft shallow depth of field, realistic construction. This is a close-up of details, no full elevator in frame. Clean calm editorial product photography, no people, logos, watermark or collage.",
+      "sourceGeneratedPath": "C:\\Users\\wasim.khalifa\\.codex\\generated_images\\01a26544-02f6-7890-a907-88ef8a4a5bdd\\exec-6d75e71c-01b6-40a2-b4e7-ab626766533d.png",
+      "source": "/assets/stridz/generated/control-detail.png",
+      "file": "/assets/stridz/generated/control-detail.webp",
+      "alt": "Bronze lift call button and walnut material detail — AI-generated design concept"
+    },
+    {
+      "key": "planning",
+      "prompt": "Use case: photorealistic-natural. Asset type: wide landscape 16:9 editorial photograph for a premium Indian home elevator company's planning section. A professional Indian woman architect and an Indian homeowner couple in their late fifties sitting naturally around a large timber table, reviewing a residential floor plan and a few stone and metal material samples. Bright considered contemporary home with greenery outside, pale neutral walls and soft daylight. Candid attentive conversation, realistic hands and faces, modest refined everyday clothing, relaxed competent mood. Frame people and workspace with balanced architectural breathing room. No elevator as central subject, no readable plan text or logos, no hardhats, no staged handshake, no watermark.",
+      "sourceGeneratedPath": "C:\\Users\\wasim.khalifa\\.codex\\generated_images\\01a26544-02f6-7890-a907-88ef8a4a5bdd\\exec-dcf3772e-279e-4468-85d4-0091f819a63b.png",
+      "source": "/assets/stridz/generated/planning.png",
+      "file": "/assets/stridz/generated/planning.webp",
+      "alt": "Illustrative architect and homeowners discussing a residential plan — AI-generated concept"
+    },
+    {
+      "key": "curved-stairlift",
+      "prompt": "Use case: photorealistic-natural. Asset type: portrait 3:4 home accessibility editorial product photo. View from the upper landing down a graceful curved dark walnut staircase in a bright white Indian duplex, showing one compact realistic cream upholstered stairlift chair safely parked at a landing on a SINGLE slim rail securely fixed along the inner stair edge. Coherent stair treads, continuous dark wood handrail, practical footrest and seatbelt, room to walk on stairs. Natural daylight and white plaster contrast the rich brown timber, a small green plant nearby. An authentic architectural photograph of an accessible home design concept. No people, text, logos, watermark, duplicated rails, floating parts or impossible chair orientation.",
+      "sourceGeneratedPath": "C:\\Users\\wasim.khalifa\\.codex\\generated_images\\01a26544-02f6-7890-a907-88ef8a4a5bdd\\exec-52f0e10c-8d4d-4ce4-861b-6722562d4817.png",
+      "source": "/assets/stridz/generated/curved-stairlift.png",
+      "file": "/assets/stridz/generated/curved-stairlift.webp",
+      "alt": "Cream stairlift on a curved timber staircase — AI-generated design concept"
+    }
+  ]
+}

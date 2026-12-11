@@ -1,0 +1,16 @@
+dist/
+node_modules/
+/assets/framer/images/
+.data/
+.reference/*
+!.reference/scissor-baseline/
+!.reference/stridz/
+.reference/stridz/*
+!.reference/stridz/image-inventory.json
+.qa/
+*.log
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
